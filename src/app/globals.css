@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased text-bakery-brown bg-cream-50;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply max-w-6xl mx-auto px-4 sm:px-6;
+  }
+  .btn-primary {
+    @apply bg-bakery-brown text-cream-100 px-6 py-3 rounded-lg font-medium
+           hover:bg-bakery-brown-dark transition-colors duration-200;
+  }
+  .btn-outline {
+    @apply border-2 border-bakery-brown text-bakery-brown px-6 py-3 rounded-lg font-medium
+           hover:bg-bakery-brown hover:text-cream-100 transition-colors duration-200;
+  }
+}
